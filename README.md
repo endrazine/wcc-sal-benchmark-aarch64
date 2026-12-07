@@ -91,7 +91,7 @@ threshold then removes sampling noise.
 
 - `rpi3bplus-wcc-sal-aarch64.img.xz` — Compressed SD card image of the board with WCC installed
   and the benchmark results, published as a GitHub Release asset (not in the repository tree).
-  Credentials and host keys scrubbed. SHA-256 published alongside the asset.
+  Credentials and host keys scrubbed. SHA-256: `3c73a04e02052a3e8af5efd5a84a94f3d1fb1b834d6767887cfbb71bb947355b`
 - `sal_bench.tgz` — Benchmark output files:
   - `arch_metadata.json` — Board and configuration metadata
   - `learnwitch.log` — Raw `wsh testfunc()` TAG output
