@@ -124,6 +124,8 @@ threshold then removes sampling noise.
                Oracle Results on AArch64}},
   year      = {2026},
   publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24946948},
+  url       = {https://doi.org/10.5281/zenodo.24946948},
   note      = {Raspberry Pi 3 Model B+, Broadcom BCM2837B0, Cortex-A53 ARMv8-A}
 }
 ```
