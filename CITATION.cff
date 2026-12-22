@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "WCC SAL Benchmark — AArch64"
+abstract: >-
+  Single-board (AArch64, glibc) reproduction of the Witchcraft Compiler
+  Collection (wsh) SAL (Source Annotation Language) discovery experiment. One of
+  the original per-architecture benchmarks later consolidated into the
+  multi-architecture benchmark (DOI 10.5281/zenodo.25539976).
+type: software
+authors:
+  - family-names: Brossard
+    given-names: Jonathan
+    affiliation: "CNAM / CEDRIC; MOABI Solutions"
+    orcid: "https://orcid.org/0009-0004-8031-1438"
+license: CC-BY-4.0
+repository-code: "https://github.com/endrazine/wcc-sal-benchmark-aarch64"
+keywords:
+  - Source Annotation Language
+  - SAL
+  - fault injection
+  - libc
+  - binary analysis
+  - AArch64
+version: "1.0.0"
+date-released: "2026-12-22"
+

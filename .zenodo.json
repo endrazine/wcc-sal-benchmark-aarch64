@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "WCC SAL Benchmark — AArch64",
+  "description": "Single-board (AArch64, glibc) reproduction of the Witchcraft Compiler Collection (wsh) SAL (Source Annotation Language) discovery experiment: a fault-injection oracle infers each libc function's pointer-access annotations (_In_/_Out_/_Inout_) by poisoning arguments, calling the reflected function, catching the resulting SIGSEGV/SIGBUS and classifying the access. One of the original per-architecture benchmarks later consolidated into the multi-architecture benchmark at https://github.com/endrazine/wcc-sal-benchmark-multiarch (DOI 10.5281/zenodo.25539976).",
+  "creators": [
+    {
+      "name": "Brossard, Jonathan",
+      "affiliation": "CNAM / CEDRIC; MOABI Solutions"
+    }
+  ],
+  "keywords": [
+    "Source Annotation Language",
+    "SAL",
+    "fault injection",
+    "libc",
+    "binary analysis",
+    "Witchcraft Compiler Collection",
+    "AArch64"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
